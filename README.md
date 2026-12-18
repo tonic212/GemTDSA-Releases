@@ -4,12 +4,12 @@ GemTD Standalone Edition is a gem-crafting tower defense game. Draft gems, arran
 
 ## Downloads
 
-### Current beta · 0.8.7.4 Beta 1
+### Current beta · 0.8.7.5 Beta 1
 
-- [Windows x64 installer](https://github.com/tonic212/GemTDSA-Releases/releases/download/v0.8.7.4-beta.1/GemTDSA-Setup-x64.exe)
-- [Android ARM64 APK](https://github.com/tonic212/GemTDSA-Releases/releases/download/v0.8.7.4-beta.1/GemTDSA-Android-arm64.apk)
-- [SHA-256 checksums](https://github.com/tonic212/GemTDSA-Releases/releases/download/v0.8.7.4-beta.1/SHA256SUMS.txt)
-- [Release notes](https://github.com/tonic212/GemTDSA-Releases/releases/tag/v0.8.7.4-beta.1)
+- [Windows x64 installer](https://github.com/tonic212/GemTDSA-Releases/releases/download/v0.8.7.5-beta.1/GemTDSA-Setup-x64.exe)
+- [Android ARM64 APK](https://github.com/tonic212/GemTDSA-Releases/releases/download/v0.8.7.5-beta.1/GemTDSA-Android-arm64.apk)
+- [SHA-256 checksums](https://github.com/tonic212/GemTDSA-Releases/releases/download/v0.8.7.5-beta.1/SHA256SUMS.txt)
+- [Release notes](https://github.com/tonic212/GemTDSA-Releases/releases/tag/v0.8.7.5-beta.1)
 
 [Browse all releases](https://github.com/tonic212/GemTDSA-Releases/releases). The [stable Windows installer](https://github.com/tonic212/GemTDSA-Releases/releases/latest/download/GemTDSA-Setup-x64.exe) link becomes active with the first stable release.
 
